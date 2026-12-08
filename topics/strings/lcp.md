@@ -178,3 +178,5 @@ else: interval_root = NONE
 - [Лекция № 20, 1:12:43–1:16:45](../../lectures/lecture_20_retelling.md#lcp-pairs), [1:16:45–1:19:35](../../lectures/lecture_20_retelling.md#lcp-minimum) — дерево интервалов, минимум соседей.
 - [Лекция № 20, 1:19:35–1:29:19](../../lectures/lecture_20_retelling.md#lcp-dfs), [1:29:19–1:37:47](../../lectures/lecture_20_retelling.md#lcp-tree) — LCA и построение всех нужных значений.
 - [D. Gusfield, Algorithms on Strings, Trees, and Sequences, 1997, § 7.14.5, с. 154–155, леммы 7.14.1–7.14.2, теорема 7.14.4](https://www.inf.ufes.br/~berilhes/Cursos/TBO2008-1/gusfield.pdf#page=83) — проверен доступный текст; изображения PDF не открылись. Формальные обозначения, псевдокод DFS и дерево из 2n−3 узлов изложены самостоятельно.
+
+- [Лекция № 21, 00:00–02:18](../../lectures/lecture_21_retelling.md#review) — повтор амортизации сравнений при ускоренном поиске. Построение SA удвоением разобрано далее, но алгоритм вычисления соседних LCP без дерева в записи отсутствует.
