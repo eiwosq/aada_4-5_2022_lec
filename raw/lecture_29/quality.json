@@ -1,0 +1,22 @@
+{
+  "lecture": 29,
+  "semester": 5,
+  "sourceSegmentCount": 1159,
+  "retainedSegmentCount": 1048,
+  "removedSegmentCount": 111,
+  "redactedSegmentCount": 1,
+  "sourceCompletedMarkerPresent": true,
+  "reviewWindowCount": 34,
+  "acceptedWindows": 31,
+  "rejectedWindows": 3,
+  "repairRangesMs": [
+    [
+      923480,
+      971610
+    ]
+  ],
+  "unresolvedOriginalRangesMs": [],
+  "userConfirmedSilentTail": false,
+  "sourceRecognitionDurationMs": 4916083,
+  "notes": "Intervals and confidence values describe the original recognition, before editorial redaction. They are not recomputed accuracy scores."
+}

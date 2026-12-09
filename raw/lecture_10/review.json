@@ -1,0 +1,137 @@
+[
+  {
+    "startMs": 221900,
+    "endMs": 253060,
+    "status": "ok"
+  },
+  {
+    "startMs": 276260,
+    "endMs": 308060,
+    "status": "ok"
+  },
+  {
+    "startMs": 338080,
+    "endMs": 371140,
+    "status": "ok"
+  },
+  {
+    "startMs": 427620,
+    "endMs": 473140,
+    "status": "ok"
+  },
+  {
+    "startMs": 494800,
+    "endMs": 528800,
+    "status": "ok"
+  },
+  {
+    "startMs": 816450,
+    "endMs": 889960,
+    "status": "ok"
+  },
+  {
+    "startMs": 936947,
+    "endMs": 972927,
+    "status": "ok"
+  },
+  {
+    "startMs": 999010,
+    "endMs": 1030490,
+    "status": "ok"
+  },
+  {
+    "startMs": 1057870,
+    "endMs": 1090370,
+    "status": "ok"
+  },
+  {
+    "startMs": 1592990,
+    "endMs": 1628150,
+    "status": "ok"
+  },
+  {
+    "startMs": 1839480,
+    "endMs": 1869940,
+    "status": "ok"
+  },
+  {
+    "startMs": 2065110,
+    "endMs": 2110750,
+    "status": "ok"
+  },
+  {
+    "startMs": 2216570,
+    "endMs": 2249210,
+    "status": "ok"
+  },
+  {
+    "startMs": 2256370,
+    "endMs": 2332970,
+    "status": "ok"
+  },
+  {
+    "startMs": 2615660,
+    "endMs": 2656780,
+    "status": "ok"
+  },
+  {
+    "startMs": 2740150,
+    "endMs": 2778630,
+    "status": "ok"
+  },
+  {
+    "startMs": 2868900,
+    "endMs": 2911920,
+    "status": "ok"
+  },
+  {
+    "startMs": 3075000,
+    "endMs": 3108000,
+    "status": "ok"
+  },
+  {
+    "startMs": 3165100,
+    "endMs": 3200100,
+    "status": "ok"
+  },
+  {
+    "startMs": 3215100,
+    "endMs": 3249100,
+    "status": "ok"
+  },
+  {
+    "startMs": 3341830,
+    "endMs": 3376850,
+    "status": "ok"
+  },
+  {
+    "startMs": 3590365,
+    "endMs": 3622945,
+    "status": "ok"
+  },
+  {
+    "startMs": 3914410,
+    "endMs": 3946810,
+    "status": "ok"
+  },
+  {
+    "startMs": 3961670,
+    "endMs": 3995050,
+    "status": "ok"
+  },
+  {
+    "startMs": 4132710,
+    "endMs": 4175350,
+    "status": "ok"
+  },
+  {
+    "startMs": 4315000,
+    "endMs": 4351000,
+    "status": "rejected"
+  },
+  {
+    "startMs": 4414000,
+    "endMs": 4476667,
+    "status": "ok"
+  }
+]

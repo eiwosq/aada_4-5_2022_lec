@@ -1,0 +1,147 @@
+[
+  {
+    "startMs": 69000,
+    "endMs": 102000,
+    "status": "ok"
+  },
+  {
+    "startMs": 192830,
+    "endMs": 223230,
+    "status": "ok"
+  },
+  {
+    "startMs": 227000,
+    "endMs": 259800,
+    "status": "ok"
+  },
+  {
+    "startMs": 330560,
+    "endMs": 365800,
+    "status": "ok"
+  },
+  {
+    "startMs": 476900,
+    "endMs": 517740,
+    "status": "ok"
+  },
+  {
+    "startMs": 523440,
+    "endMs": 553640,
+    "status": "ok"
+  },
+  {
+    "startMs": 580187,
+    "endMs": 616167,
+    "status": "ok"
+  },
+  {
+    "startMs": 851160,
+    "endMs": 890720,
+    "status": "ok"
+  },
+  {
+    "startMs": 909720,
+    "endMs": 941380,
+    "status": "ok"
+  },
+  {
+    "startMs": 1029430,
+    "endMs": 1060390,
+    "status": "ok"
+  },
+  {
+    "startMs": 1124775,
+    "endMs": 1165275,
+    "status": "ok"
+  },
+  {
+    "startMs": 1605500,
+    "endMs": 1695500,
+    "status": "ok"
+  },
+  {
+    "startMs": 1665500,
+    "endMs": 1697500,
+    "status": "ok"
+  },
+  {
+    "startMs": 1726020,
+    "endMs": 1758020,
+    "status": "ok"
+  },
+  {
+    "startMs": 1860000,
+    "endMs": 1917000,
+    "status": "ok"
+  },
+  {
+    "startMs": 2015845,
+    "endMs": 2045865,
+    "status": "ok"
+  },
+  {
+    "startMs": 2474900,
+    "endMs": 2507220,
+    "status": "ok"
+  },
+  {
+    "startMs": 2553920,
+    "endMs": 2584340,
+    "status": "ok"
+  },
+  {
+    "startMs": 3355080,
+    "endMs": 3396080,
+    "status": "ok"
+  },
+  {
+    "startMs": 3434080,
+    "endMs": 3480080,
+    "status": "ok"
+  },
+  {
+    "startMs": 3547450,
+    "endMs": 3578450,
+    "status": "rejected"
+  },
+  {
+    "startMs": 3658350,
+    "endMs": 3704350,
+    "status": "ok"
+  },
+  {
+    "startMs": 3791470,
+    "endMs": 3824170,
+    "status": "ok"
+  },
+  {
+    "startMs": 4191160,
+    "endMs": 4232400,
+    "status": "ok"
+  },
+  {
+    "startMs": 4239040,
+    "endMs": 4273440,
+    "status": "ok"
+  },
+  {
+    "startMs": 4302560,
+    "endMs": 4337940,
+    "status": "ok"
+  },
+  {
+    "startMs": 4350680,
+    "endMs": 4411160,
+    "status": "ok"
+  },
+  {
+    "startMs": 4492650,
+    "endMs": 4550650,
+    "status": "ok"
+  },
+  {
+    "startMs": 4785640,
+    "endMs": 4818960,
+    "status": "ok"
+  }
+]

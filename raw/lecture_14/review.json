@@ -1,0 +1,177 @@
+[
+  {
+    "startMs": 107160,
+    "endMs": 140080,
+    "status": "ok"
+  },
+  {
+    "startMs": 305750,
+    "endMs": 342010,
+    "status": "ok"
+  },
+  {
+    "startMs": 405600,
+    "endMs": 441600,
+    "status": "ok"
+  },
+  {
+    "startMs": 543050,
+    "endMs": 575050,
+    "status": "ok"
+  },
+  {
+    "startMs": 663620,
+    "endMs": 703180,
+    "status": "ok"
+  },
+  {
+    "startMs": 831260,
+    "endMs": 861600,
+    "status": "ok"
+  },
+  {
+    "startMs": 916700,
+    "endMs": 978980,
+    "status": "ok"
+  },
+  {
+    "startMs": 1069250,
+    "endMs": 1101150,
+    "status": "ok"
+  },
+  {
+    "startMs": 1161650,
+    "endMs": 1219810,
+    "status": "ok"
+  },
+  {
+    "startMs": 1538890,
+    "endMs": 1575450,
+    "status": "ok"
+  },
+  {
+    "startMs": 1788300,
+    "endMs": 1819860,
+    "status": "ok"
+  },
+  {
+    "startMs": 2026580,
+    "endMs": 2058580,
+    "status": "ok"
+  },
+  {
+    "startMs": 2083120,
+    "endMs": 2113620,
+    "status": "rejected"
+  },
+  {
+    "startMs": 2268670,
+    "endMs": 2300530,
+    "status": "ok"
+  },
+  {
+    "startMs": 2635580,
+    "endMs": 2721660,
+    "status": "ok"
+  },
+  {
+    "startMs": 2730540,
+    "endMs": 2770260,
+    "status": "ok"
+  },
+  {
+    "startMs": 3074850,
+    "endMs": 3115130,
+    "status": "ok"
+  },
+  {
+    "startMs": 3325200,
+    "endMs": 3389500,
+    "status": "ok"
+  },
+  {
+    "startMs": 3539450,
+    "endMs": 3574450,
+    "status": "ok"
+  },
+  {
+    "startMs": 3597450,
+    "endMs": 3628010,
+    "status": "ok"
+  },
+  {
+    "startMs": 3751180,
+    "endMs": 3801340,
+    "status": "ok"
+  },
+  {
+    "startMs": 3833820,
+    "endMs": 3863820,
+    "status": "ok"
+  },
+  {
+    "startMs": 3923250,
+    "endMs": 3957250,
+    "status": "ok"
+  },
+  {
+    "startMs": 4039370,
+    "endMs": 4072310,
+    "status": "ok"
+  },
+  {
+    "startMs": 4114020,
+    "endMs": 4161700,
+    "status": "ok"
+  },
+  {
+    "startMs": 4197450,
+    "endMs": 4228210,
+    "status": "ok"
+  },
+  {
+    "startMs": 4337690,
+    "endMs": 4378370,
+    "status": "ok"
+  },
+  {
+    "startMs": 4765060,
+    "endMs": 4806060,
+    "status": "ok"
+  },
+  {
+    "startMs": 4830550,
+    "endMs": 4863830,
+    "status": "ok"
+  },
+  {
+    "startMs": 5038380,
+    "endMs": 5070700,
+    "status": "ok"
+  },
+  {
+    "startMs": 5206430,
+    "endMs": 5237490,
+    "status": "ok"
+  },
+  {
+    "startMs": 5268070,
+    "endMs": 5298470,
+    "status": "rejected"
+  },
+  {
+    "startMs": 5362360,
+    "endMs": 5392360,
+    "status": "ok"
+  },
+  {
+    "startMs": 5481050,
+    "endMs": 5511050,
+    "status": "ok"
+  },
+  {
+    "startMs": 5547420,
+    "endMs": 5584300,
+    "status": "ok"
+  }
+]
